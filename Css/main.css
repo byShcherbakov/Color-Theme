@@ -47,4 +47,5 @@ body{
 .btn:hover{
     background: #222;
     color: #fff;
+    transition: all 0.275s ease-in;
 }
